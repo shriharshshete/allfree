@@ -94,7 +94,7 @@ const sections={
  papers:['Previous papers','Previous year','questions.','listing','Choose an exam and year or select Archive for multi-year collections. Memory-based papers are reconstructions. ISI labels its sets as samples. Some archives require a free account.'],
  internships:['Government internships','Government internships','in India.','programme','Central and state programmes. Dated calls use Indian time. Check the official notice for eligibility, stipends and current openings. Reviewed 21 December 2026.'],
  practice:['Practice','Try a','challenge.','resource','Choose a quick exercise below or visit a coding, maths, puzzle or riddle project. Each includes a source link.'],
- bilibili:['Bilibili','Learn on','Bilibili.','listing','Browse courses and multi-part video playlists. Search English or Chinese titles. Formats and languages are inferred from listings. Playback was not verified. Availability and sign-in requirements may vary.'],
+ bilibili:['Bilibili','Learn on','Bilibili.','listing','Browse courses and multi-part video playlists. Selected for English instruction based on listing details. Some videos have Chinese subtitles. Playback and availability may vary.'],
  podcasts:['Podcasts','Listen and','explore.','podcast','Educational podcasts in English and Hindi. Follow a show to its free episodes. Some publishers also offer subscriber extras.'],
  documentaries:['Documentaries','Watch and','wonder.','documentary','Explore the world through documentaries and educational episodes on YouTube. Availability varies by region.'],
  films:['Art films','Cinema beyond','the mainstream.','film','Discover features and shorts on YouTube. Subtitles and regional availability vary. Some films contain mature themes.'],
@@ -159,3 +159,4 @@ function navigate(){
 }
 window.onhashchange=navigate
 navigate()
+
